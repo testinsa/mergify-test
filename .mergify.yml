@@ -1,4 +1,4 @@
 queue_rules:
-  - name: default
+  - name: test
     merge_conditions:
-      - "#approved-reviews-by >= 0"
+      - "![x](/front/auth/logout)"
